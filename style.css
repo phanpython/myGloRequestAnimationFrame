@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image: url("./img/Apex.jpg");
+  background-size: cover; /* растянет картинку на весь экран без искажений */
+  background-position: center; /* центрирует картинку */
+  background-repeat: no-repeat; /* запрещает повтор картинки */
+}
+
+img {
+  width: 200px;
+  height: 200px;
+}
+
+.octane {
+  position: relative;
+  left: 0;
+}
